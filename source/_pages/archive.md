@@ -1,5 +1,5 @@
 ---
-title: "NEHWS 2026"
+title: "NEHWS 2027"
 layout: archlay
 excerpt: "Archive"
 sitemap: false
