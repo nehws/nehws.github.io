@@ -1,5 +1,5 @@
 ---
-title: "NEHWS 2026"
+title: "NEHWS 2027"
 layout: textlay
 excerpt: "Program"
 sitemap: false
@@ -26,8 +26,9 @@ permalink: /program/
 
 ### **Program** ###
 
-<!-- ### **[Program](/images/NEHWS_25_Program_01.pdf)** ### -->
+The NEHWS 2027 program will be announced soon. Please check back for updates.
 
+<!-- 
 | Time                      | Session Chair          | Session Details                                                                                                |
 | ------------------------- | :--------------------: | -----------------------------------------------------------------------------------------------------------    |
 | **8:00 - 9:00**           |                        | **Registration and Breakfast**                                                                                            |
@@ -143,4 +144,4 @@ permalink: /program/
 - **FANBLEED: Stealing Your Secrets via Observing Your Cooling Fan**\
   Sisheng Liang, Zhengxiong Li, Zihao Zhan and Zhenkai Zhang
   
-<BR>
+<BR> -->

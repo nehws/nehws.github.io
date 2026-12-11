@@ -6,11 +6,142 @@ sitemap: false
 permalink: /archive/
 ---
 
+* [NEHWS 2026](#nehws-2026--tufts-university-medford-ma), 4/24/2026, Tufts University, Medford, MA 
 * [NEHWS 2025](#nehws-2025--massachusetts-institute-of-technology-cambridge), 4/18/2025, Massachusetts Institute of Technology, Cambridge, MA
 * [NEHWS 2024](#nehws-2024--worcester-polytechnic-institute-worcester), 4/5/2024, Worcester Polytechnic Institute, Worcester, MA
 * [NEHWS 2023](#nehws-2023--northeastern-university-boston), 4/7/2023, Northeastern University, Boston, MA
 * [NEHWS 2022](#nehws-2022--university-of-massachusetts-amherst), 4/1/2022, University of Massachusetts, Amherst, MA
 * [NEHWS 2021](#nehws-2021--virtual), 4/9/2021, Virtual
+
+### NEHWS 2026 @ Tufts University, Medford, MA ###
+<figure class="fourth" style="text-align:center">
+<a href="https://engineering.tufts.edu/ece/"><img src="/images/tufts_ece_logo.png" style="width: 235px"></a>
+<a href="https://cybersecurity.tufts.edu/"><img src="/images/tufts_cybersecurity_logo.png" style="width: 275px"></a>
+<a href="https://www.zerorisc.com/"><img src="/images/logo_zerorisc.jpg" style="width: 120px"></a>
+<a href="https://www.draper.com"><img src="/images/logo_draper.svg" style="width: 160px"></a>
+<a href="https://www.nsf.gov/"><img src="/images/logo_nsf.png" style="width: 120px"></a>
+<a href="https://nemicroelectronics.org/"><img src="/images/sponsor_logo_nemc.png" style="width: 150px"></a>
+<a href="https://analog.com/"><img src="/images/logo_adi.png" style="width: 150px"></a>
+<a href="https://optimist-ose.org/"><img src="/images/sponsor_logo_optimist.jpg" style="width: 200px"></a>
+<a href="https://sites.google.com/view/whaaam"><img src="/images/sponsor_logo_whaaam.png" style="width: 90px"></a>
+</figure>
+
+<p style="text-align:center"><img src="/images/nehws26.png" style="width: 500px"></p>
+
+The sixth NEHWS was organized on 24 April, 2026 at the Tufts University in Cambridge, MA.
+
+| Time                      | Session Chair          | Session Details                                                                                                |
+| ------------------------- | :--------------------: | -----------------------------------------------------------------------------------------------------------    |
+| **8:00 - 9:00**           |                        | **Registration and Breakfast**                                                                                            |
+| **9:00 - 9:15**           |  Yingjie Lao and Marco Donato          | **Welcome Remarks**                                                                                            |
+| **9:15 - 9:30**           |  Yingjie Lao           | **Opening remarks by [Dean Kyongbum Lee](https://engineering.tufts.edu/about/leadership/dean)**                |
+|                           |                        | **News from the NEHWS Community**                                                                              |
+| **9:30 - 10:30**           | Berk Sunar and         | **Panel Discussion:** *"The Geopolitics of Hardware Security"*                                                |
+|                           | Patrick Schaumont      | - [Junfeng Fan](/speakers#junfeng-fan) (Open Security Research)                                                |
+|                           |                        | - [Jeyavijayan (JV) Rajendran](/speakers#JV-Rajendran) (Texas A&M University Engineering)          |
+|                           |                        | - [Ahmad-Reza Sadeghi](/speakers#ahmad-reza-sadeghi) (Technical University of Darmstadt)                       |
+|                           |                        | - [Sandeep Shukla](/speakers#sandeep-shukla) (International Institute of Information Technology - Hyderabad)   |
+| **10:30 - 10:45**         |                        | Break                                                                                                          |
+| **10:45 - 12:00**         | Dean Sullivan          | **Submitted Talks — Session I**                                                                                |
+|                           |                        | **Long Talk:** *Securing Cryptographic Software via Typed Assembly Language*                                   |
+|                           |                        | Shixin Song, Tingzhen Dong, Kori Nwabueze, Julian Zanders, Andres Erbsen, Adam Chipala and Mengjia Yan         |
+|                           |                        | **Short Talk:** *A New Wave: Symbolic Wavelets for Key Extraction in Noisy Environments*                       |
+|                           |                        | Lil Peeler and Fatemeh Ganji                                                                                   |
+|                           |                        | **Long Talk:** *Leveraging AI ASICs for Homomorphic Encryption*                                                |
+|                           |                        | Jianming Tong, Tianhao Huang, Jingtian Dang, Leo de Castro, Anirudh Itagi, Anupam Golder, Asra Ali, Jeremy Kun, Jeven Jiang, Shruthi Gorantala, Baiyu Li, Arvind Arvind, Edward Suh and Tushar Krishna|
+|                           |                        | **Short Talk:** *Power Side-Channel and Fault Attacks Against Protected ML-DSA Implementations*                |
+|                           |                        | Vincent Quentin Ulitzsch						                                                                            |
+|                           |                        | **Long Talk:** *Graph in the Vault: Protecting Edge GNN Inference with Trusted Execution*						          |
+|                           |                        | Tianhong Xu, Ruyi Ding and Yunsi Fei					                                                                  |
+|                           |                        | **Short Talk:** *Exploiting BRAM Data Remanence for Cross-Tenant Attacks*                                    |
+|                           |                        | Bharadwaj Madabhushi, Chandra Sekhar Mummidi and Sandip Kundu                                                        |
+| **12:00 - 1:30**          |                        | **Lunch and Poster Session**                                                                                |
+| **1:30 - 2:30**           | Dean Sullivan          | **Invited Keynote by [Ryan Kastner](/speakers#ryan-kastner) (UCSD)**                                                                     |
+| **2:30 - 2:40**           |                        | Break                                                                                                       |
+| **2:40 - 3:45**           | Prabuddha              | **Submitted Talks— Session II**                                                                             |
+|                           | Chakraborty            | **Long Talk:** *MoEcho: Exploiting Side-Channel Attacks to Compromise User Privacy in Mixture-of-Experts LLMs*|
+|                           |                        | Ruyi Ding, Tianhong Xu and Yunsi Fei						                                                                  |
+|                           |                        | **Short Talk:** *Defeating Transient Execution Attacks by Limiting Secret Reachability through REGISTER HIDING and SHADOWCFI*						 |
+|                           |                        | Daniel Trujillo, Jagadish Kotra, David Kaplan and Mengjia Yan						                                                           |
+|                           |                        | **Long Talk:** *ShadowScopre: Robust GPU Monitoring and Validation via Composable Side-Channel Signals*						                                 |
+|                           |                        | Yichang Zhang, Ghadeer Almusaddar, Saber Ganjisaffar, Barry Williams, Yu David Liu, Dmitry Ponomarev and Nael Abu-Ghazeleh                                                               |
+|                           |                        | **Short Talk:** *GlitchSnipe: Toward Localized Voltage Fault*						                                       |
+|                           |                        | Fatemeh Khojasteh Dana, Saleh Khalsa Monfared, Hamed Okhravi and Shahin Tajik						 |
+|                           |                        | **Long Talk:** *Reverse Engineering DVFS Mechanisms*														 |
+|                           |                        | Ryan Piersma, Tawid Bhuiyan, Tanvir Ahmed and Simha Sethumadhavan						                                                                       |
+| **3:45 - 4:45**           | Shahin Tajik           | **Invited Keynote by [Yuval Yarom](/speakers#yuval-yarom) (RUB)**                                                      |
+| **4:45 - 5:00**           | Orlando Arias and Yingjie Lao            | **Best Poster Award and Closing Remarks**                                                                   |
+| **5:00 - 5:15**           |                        | Break                                                                   |
+| **5:15 - 6:30**           | Seyedmohammad Nouraniboosjin  and Dean Sullivan | **NEHWS’26 Closing Reception: [OPTIMIST](https://optimist-ose.org/) & [WHAAAM](https://sites.google.com/view/whaaam) Project Updates** |
+
+
+### **Posters** ###
+
+- *Securing Cryptographic Software via Typed Assembly Language*\
+  Shixin Song, Tingzhen Dong, Kosi Nwabueze, Julian Zanders, Andres Erbsen, Adam Chlipala and Mengjia Yan
+
+- *Power Side-Channel and Fault Attacks Against Protected ML-DSA Implementations*\
+  Vincent Quentin Ulitzsch
+
+- *I Know What You Are Reading: Evaluating Readout Crosstalk in Cloud-based Quantum Computers*\
+  Yizhuo Tan and Jakub Szefer
+
+- *TraceQ: Trace-Based Reconstruction of Quantum Circuit Dataflow in Surface-Code Fault-Tolerant Quantum Computing*\
+  Theodoros Trochatos, Christopher Kang, Andrew Wang, Frederic T. Chong and Jakub Szefer
+
+- *Fault Injection Attacks on Q-Learning: Analysis, Vulnerabilities, and Countermeasures*\
+  Tom Slooff, Anthony Etim, Jiaqi Yu, Francesco Regazzoni and Jakub Szefer
+
+- *HoloCode: Hybrid Optical-Electronic Edge Encoding for Privacy-Preserving Cloud Training*\
+  Ruofan Xing, Arman Akbari, Weikai Lin, Adith Boloor, Alexander Montes McNeil, Michael Moebius, Yongmin Liu, Yuhao Zhu and Xuan Zhang
+
+- *Semantic Mutation and Systematic Evaluation of Automated Hardware Repair*\
+  Maisha Mastora and Dean Sullivan
+
+- *A Post-Silicon Side-Channel Validation Framework for Cryptographic Accelerators*\
+  Hubert Liu, Snehashis Roy and Patrick Schaumont
+
+- *Explainable AI Driven Power Side-Channel Estimation and Mitigation for Secure Digital Hardware*\
+  Tanzim Mahfuz, Sudipta Paria, Tasneem Suha, Swarup Bhunia and Prabuddha Chakraborty
+
+- *Defeating Transient Execution Attacks by Limiting Secret Reachability through REGISTER HIDING and SHADOWCFI*\
+  Daniel Trujillo, Jagadish Kotra, David Kaplan and Mengjia Yan
+
+- *Accelerating FrodoKEM in Hardware*\
+  Sanjay Deshpande, Patrick Longa and Jakub Szefer
+
+- *SquareLoop: Explore Optimal Authentication Block Strategy for ML*\
+  Jan Strzeszynski, Jianming Tong, Kyungmi Lee, Nathan Xiong, Angshuman Parashar, Joel S. Emer, Tushar Krishna and Mengjia Yan
+
+- *Attacking CPU–iGPU Shared-Memory DNN Inference in Intel Heterogeneous Systems*\
+  Yufei Wang and Yunsi Fei
+
+- *Protecting Analog Circuits using Switch Mode Time Domain Locking*\
+  Utkarsh Kumar and Aatmesh Shrivastava
+
+- *BLADE: Bit-level Fault Analysis via Differentiable Estimation*\
+  Zafaryab Haider, Md Hafizur Rahman, Shane Moeykens, Vijay Devabhaktuni and Prabuddha Chakraborty
+
+- *Compass: Navigating the Design Space of Taint Schemes for RTL Security Verification*\
+  Yuheng Yang, Qinhan Tan, Thomas Bourgeat, Sharad Malik and Mengjia Yan
+
+- *CacheBlitz: Reinforcement Learning for Cache Contention Attack Optimization*\
+  Shayan Chatiwala and Mulong Luo
+
+- *Cartographer: Enumerating Scan Chains for Visibility Into the Register Layer of Commercial ICs During Fault Injection*\
+  Thei Riley, Dillibabu Shanmugam and Patrick Schaumont
+
+- *WAVE: Leveraging Architecture Observation for Privacy-Preserving Model Oversight*\
+  Haoxuan Xu, Chen Gong, Beijie Liu, Haizhong Zheng, Beidi Chen and Mengyuan Li
+
+- *Fault Injection Attacks and Countermeasures on TinyML Algorithms*\
+  Anthony Etim, Srilalith Nampally, Aubtin Rasouli, Dustin Mazza, Krishna Chilakapati, Tinghung Chiu, Ferhat Erata, Leyla Nazhandali, Wenjie Xiong and Jakub Szefer
+
+- *Protecting Localized Reasoning Engines as Critical IP in LLM-Assisted EDA*\
+  Weimin Fu and Xiaolong Guo
+
+- *FANBLEED: Stealing Your Secrets via Observing Your Cooling Fan*\
+  Sisheng Liang, Zhengxiong Li, Zihao Zhan and Zhenkai Zhang
 
 ### NEHWS 2025 @ Massachusetts Institute of Technology, Cambridge ###
 <figure class="fourth">
@@ -19,7 +150,7 @@ permalink: /archive/
 <a href="https://www.eecs.mit.edu/"><img src="/images/mit_eecs.png" style="width: 225px"></a>
 <a href="https://www.nsf.gov/"><img src="/images/logo_nsf.png" style="width: 150px"></a>
 <a href="https://www.baesystems.com/en/home"><img src="/images/bae-logo.png" style="width: 200px"></a>
-<a href="https://www.draper.com"><img src="/images/logo_draper.png" style="width: 200px"></a>
+<a href="https://www.draper.com"><img src="/images/logo_draper.svg" style="width: 200px"></a>
 <a href="https://microelectronicscommons.org/connect/northeast-microelectronics-coalition/"><img src="/images/NEMC-HUB-Large-Logo.png" style="width: 200px"></a>
 <a href="https://www.zerorisc.com/"><img src="/images/logo_zerorisc.jpg" style="width: 150px"></a>
 </figure>
